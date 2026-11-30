@@ -912,10 +912,10 @@ a {
   }
 }
 
-/* Community and sponsor cards continue the existing paper catalogue treatment. */
+/* Community cards continue the existing paper catalogue treatment. */
 .catalog-extras {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: 20px;
   margin-top: 42px;
 }
@@ -932,10 +932,6 @@ a {
 .catalog-community {
   grid-template-columns: minmax(0, 1fr) 156px;
   align-items: center;
-}
-
-.catalog-promotion {
-  align-items: stretch;
 }
 
 .catalog-extra-content {
@@ -973,8 +969,7 @@ a {
   letter-spacing: 1px;
 }
 
-.catalog-community-copy,
-.catalog-promotion-link {
+.catalog-community-copy {
   display: inline-flex;
   min-height: 42px;
   align-items: center;
@@ -993,16 +988,13 @@ a {
 }
 
 .catalog-community-copy:hover,
-.catalog-community-copy:focus-visible,
-.catalog-promotion-link:hover,
-.catalog-promotion-link:focus-visible {
+.catalog-community-copy:focus-visible {
   background: var(--border-dark);
   color: var(--bg);
   transform: translateY(-1px);
 }
 
-.catalog-community-copy:focus-visible,
-.catalog-promotion-link:focus-visible {
+.catalog-community-copy:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }

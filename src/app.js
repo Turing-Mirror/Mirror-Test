@@ -488,13 +488,13 @@ var BAND_TI_COPY = {
 };
 
 var CATALOG_EXTRAS_COPY = {
-  tc: { communityKicker: "COMMUNITY", communityTitle: "圖靈鏡 QQ 社群", communityText: "和其他測驗玩家交流結果、一起等新題庫。", communityNumber: "群號 1077458748", communityCopy: "複製群號", communityCopied: "已複製群號", communityQrAlt: "圖靈鏡 QQ 社群二維碼", promoKicker: "PROMOTION", promoTitle: "雨雲", promoText: "首月五折 · 性價比雲伺服器 / 遊戲雲 / 面板服", promoAction: "前往雨雲" },
-  sc: { communityKicker: "COMMUNITY", communityTitle: "图灵镜 QQ 社群", communityText: "和其他测试玩家交流结果，一起等新题库。", communityNumber: "群号 1077458748", communityCopy: "复制群号", communityCopied: "已复制群号", communityQrAlt: "图灵镜 QQ 社群二维码", promoKicker: "PROMOTION", promoTitle: "雨云", promoText: "首月五折 · 性价比云服务器 / 游戏云 / 面板服", promoAction: "前往雨云" },
-  hx: { communityKicker: "COMMUNITY", communityTitle: "圖靈鏡 QQ 社群", communityText: "同其他測驗玩家交流結果，等新題庫一齊開。", communityNumber: "群號 1077458748", communityCopy: "複製群號", communityCopied: "群號複製好惹", communityQrAlt: "圖靈鏡 QQ 社群二維碼", promoKicker: "PROMOTION", promoTitle: "雨雲", promoText: "首月五折 · 性價比雲伺服器 / 遊戲雲 / 面板服", promoAction: "去雨雲" },
-  wy: { communityKicker: "COMMUNITY", communityTitle: "圖靈鏡 QQ 社群", communityText: "可與諸試者交流結果，並候新題之續增。", communityNumber: "群號 1077458748", communityCopy: "複製群號", communityCopied: "群號已複製", communityQrAlt: "圖靈鏡 QQ 社群二維碼", promoKicker: "PROMOTION", promoTitle: "雨雲", promoText: "首月五折 · 雲伺服器 / 遊戲雲 / 面板服", promoAction: "往雨雲" },
-  en: { communityKicker: "COMMUNITY", communityTitle: "Turing Mirror QQ Community", communityText: "Compare results with other players and keep up with new question banks.", communityNumber: "Group 1077458748", communityCopy: "Copy group number", communityCopied: "Group number copied", communityQrAlt: "Turing Mirror QQ community QR code", promoKicker: "PROMOTION", promoTitle: "Rainyun", promoText: "50% off the first month · value cloud servers / game cloud / panel hosting", promoAction: "Visit Rainyun" },
-  yue: { communityKicker: "COMMUNITY", communityTitle: "圖靈鏡 QQ 社群", communityText: "同其他測驗玩家交流結果，一齊等新題庫。", communityNumber: "群號 1077458748", communityCopy: "複製群號", communityCopied: "已複製群號", communityQrAlt: "圖靈鏡 QQ 社群二維碼", promoKicker: "PROMOTION", promoTitle: "雨雲", promoText: "首月五折 · 性價比雲伺服器 / 遊戲雲 / 面板服", promoAction: "去雨雲" },
-  ja: { communityKicker: "COMMUNITY", communityTitle: "Turing Mirror QQ コミュニティ", communityText: "ほかの診断ユーザーと結果を共有し、新しい問題集の更新も追えます。", communityNumber: "グループ 1077458748", communityCopy: "番号をコピー", communityCopied: "番号をコピーしました", communityQrAlt: "Turing Mirror QQ コミュニティの QR コード", promoKicker: "PROMOTION", promoTitle: "Rainyun", promoText: "初月半額 · 高コスパのクラウドサーバー / ゲームクラウド / パネルホスティング", promoAction: "Rainyun へ" }
+  tc: { communityKicker: "COMMUNITY", communityTitle: "圖靈鏡 QQ 社群", communityText: "和其他測驗玩家交流結果、一起等新題庫。", communityNumber: "群號 1077458748", communityCopy: "複製群號", communityCopied: "已複製群號", communityQrAlt: "圖靈鏡 QQ 社群二維碼" },
+  sc: { communityKicker: "COMMUNITY", communityTitle: "图灵镜 QQ 社群", communityText: "和其他测试玩家交流结果，一起等新题库。", communityNumber: "群号 1077458748", communityCopy: "复制群号", communityCopied: "已复制群号", communityQrAlt: "图灵镜 QQ 社群二维码" },
+  hx: { communityKicker: "COMMUNITY", communityTitle: "圖靈鏡 QQ 社群", communityText: "同其他測驗玩家交流結果，等新題庫一齊開。", communityNumber: "群號 1077458748", communityCopy: "複製群號", communityCopied: "群號複製好惹", communityQrAlt: "圖靈鏡 QQ 社群二維碼" },
+  wy: { communityKicker: "COMMUNITY", communityTitle: "圖靈鏡 QQ 社群", communityText: "可與諸試者交流結果，並候新題之續增。", communityNumber: "群號 1077458748", communityCopy: "複製群號", communityCopied: "群號已複製", communityQrAlt: "圖靈鏡 QQ 社群二維碼" },
+  en: { communityKicker: "COMMUNITY", communityTitle: "Turing Mirror QQ Community", communityText: "Compare results with other players and keep up with new question banks.", communityNumber: "Group 1077458748", communityCopy: "Copy group number", communityCopied: "Group number copied", communityQrAlt: "Turing Mirror QQ community QR code" },
+  yue: { communityKicker: "COMMUNITY", communityTitle: "圖靈鏡 QQ 社群", communityText: "同其他測驗玩家交流結果，一齊等新題庫。", communityNumber: "群號 1077458748", communityCopy: "複製群號", communityCopied: "已複製群號", communityQrAlt: "圖靈鏡 QQ 社群二維碼" },
+  ja: { communityKicker: "COMMUNITY", communityTitle: "Turing Mirror QQ コミュニティ", communityText: "ほかの診断ユーザーと結果を共有し、新しい問題集の更新も追えます。", communityNumber: "グループ 1077458748", communityCopy: "番号をコピー", communityCopied: "番号をコピーしました", communityQrAlt: "Turing Mirror QQ コミュニティの QR コード" }
 };
 Object.assign(CATALOG_EXTRAS_COPY.tc, { socialKicker: "SOCIAL", socialTitle: "關注圖靈鏡", socialText: "取得新測驗、產品與專案動態。" });
 Object.assign(CATALOG_EXTRAS_COPY.sc, { socialKicker: "SOCIAL", socialTitle: "关注图灵镜", socialText: "获取新测试、产品与项目动态。" });
@@ -868,12 +868,6 @@ function renderCatalogExtras() {
   var communityNumber;
   var communityCopy;
   var communityQr;
-  var promotion;
-  var promotionContent;
-  var promotionKicker;
-  var promotionTitle;
-  var promotionText;
-  var promotionAction;
   var social;
   var socialContent;
   var socialKicker;
@@ -922,30 +916,6 @@ function renderCatalogExtras() {
   community.appendChild(communityContent);
   community.appendChild(communityQr);
 
-  promotion = document.createElement("section");
-  promotion.className = "catalog-extra catalog-promotion";
-  promotionContent = document.createElement("div");
-  promotionContent.className = "catalog-extra-content";
-  promotionKicker = document.createElement("p");
-  promotionKicker.className = "catalog-extra-kicker";
-  promotionKicker.textContent = copy.promoKicker;
-  promotionTitle = document.createElement("h3");
-  promotionTitle.textContent = copy.promoTitle;
-  promotionText = document.createElement("p");
-  promotionText.className = "catalog-extra-text";
-  promotionText.textContent = copy.promoText;
-  promotionAction = document.createElement("a");
-  promotionAction.className = "catalog-promotion-link";
-  promotionAction.href = "https://www.rainyun.com/m1rror_?s=RVC-Fabric";
-  promotionAction.target = "_blank";
-  promotionAction.rel = "noreferrer";
-  promotionAction.textContent = copy.promoAction;
-  promotionContent.appendChild(promotionKicker);
-  promotionContent.appendChild(promotionTitle);
-  promotionContent.appendChild(promotionText);
-  promotionContent.appendChild(promotionAction);
-  promotion.appendChild(promotionContent);
-
   social = document.createElement("section");
   social.className = "catalog-extra catalog-social";
   socialContent = document.createElement("div");
@@ -987,7 +957,6 @@ function renderCatalogExtras() {
   social.appendChild(socialContent);
   social.appendChild(socialList);
   container.appendChild(community);
-  container.appendChild(promotion);
   container.appendChild(social);
 }
 
