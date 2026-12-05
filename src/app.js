@@ -492,17 +492,17 @@ var CATALOG_EXTRAS_COPY = {
   sc: { communityKicker: "COMMUNITY", communityTitle: "图灵镜 QQ 社群", communityText: "和其他测试玩家交流结果，一起等新题库。", communityNumber: "群号 1077458748", communityCopy: "复制群号", communityCopied: "已复制群号", communityQrAlt: "图灵镜 QQ 社群二维码" },
   hx: { communityKicker: "COMMUNITY", communityTitle: "圖靈鏡 QQ 社群", communityText: "同其他測驗玩家交流結果，等新題庫一齊開。", communityNumber: "群號 1077458748", communityCopy: "複製群號", communityCopied: "群號複製好惹", communityQrAlt: "圖靈鏡 QQ 社群二維碼" },
   wy: { communityKicker: "COMMUNITY", communityTitle: "圖靈鏡 QQ 社群", communityText: "可與諸試者交流結果，並候新題之續增。", communityNumber: "群號 1077458748", communityCopy: "複製群號", communityCopied: "群號已複製", communityQrAlt: "圖靈鏡 QQ 社群二維碼" },
-  en: { communityKicker: "COMMUNITY", communityTitle: "Turing Mirror QQ Community", communityText: "Compare results with other players and keep up with new question banks.", communityNumber: "Group 1077458748", communityCopy: "Copy group number", communityCopied: "Group number copied", communityQrAlt: "Turing Mirror QQ community QR code" },
+  en: { communityKicker: "COMMUNITY", communityTitle: "QQ Community", communityText: "Compare results with other players and keep up with new question banks.", communityNumber: "Group 1077458748", communityCopy: "Copy group number", communityCopied: "Group number copied", communityQrAlt: "QQ community QR code" },
   yue: { communityKicker: "COMMUNITY", communityTitle: "圖靈鏡 QQ 社群", communityText: "同其他測驗玩家交流結果，一齊等新題庫。", communityNumber: "群號 1077458748", communityCopy: "複製群號", communityCopied: "已複製群號", communityQrAlt: "圖靈鏡 QQ 社群二維碼" },
-  ja: { communityKicker: "COMMUNITY", communityTitle: "Turing Mirror QQ コミュニティ", communityText: "ほかの診断ユーザーと結果を共有し、新しい問題集の更新も追えます。", communityNumber: "グループ 1077458748", communityCopy: "番号をコピー", communityCopied: "番号をコピーしました", communityQrAlt: "Turing Mirror QQ コミュニティの QR コード" }
+  ja: { communityKicker: "COMMUNITY", communityTitle: "QQ コミュニティ", communityText: "ほかの診断ユーザーと結果を共有し、新しい問題集の更新も追えます。", communityNumber: "グループ 1077458748", communityCopy: "番号をコピー", communityCopied: "番号をコピーしました", communityQrAlt: "QQ コミュニティの QR コード" }
 };
-Object.assign(CATALOG_EXTRAS_COPY.tc, { socialKicker: "SOCIAL", socialTitle: "關注圖靈鏡", socialText: "取得新測驗、產品與專案動態。" });
-Object.assign(CATALOG_EXTRAS_COPY.sc, { socialKicker: "SOCIAL", socialTitle: "关注图灵镜", socialText: "获取新测试、产品与项目动态。" });
-Object.assign(CATALOG_EXTRAS_COPY.hx, { socialKicker: "SOCIAL", socialTitle: "關注圖靈鏡", socialText: "新測驗、產品與專案動態都在這裡。" });
-Object.assign(CATALOG_EXTRAS_COPY.wy, { socialKicker: "SOCIAL", socialTitle: "關注圖靈鏡", socialText: "新試、產品與專案之動態皆在此。" });
-Object.assign(CATALOG_EXTRAS_COPY.en, { socialKicker: "SOCIAL", socialTitle: "Follow Turing Mirror", socialText: "Find new tests, products, and project updates." });
-Object.assign(CATALOG_EXTRAS_COPY.yue, { socialKicker: "SOCIAL", socialTitle: "關注圖靈鏡", socialText: "新測驗、產品同專案動態都喺呢度。" });
-Object.assign(CATALOG_EXTRAS_COPY.ja, { socialKicker: "SOCIAL", socialTitle: "Turing Mirror をフォロー", socialText: "新しい診断、プロダクト、プロジェクトの更新を確認できます。" });
+Object.assign(CATALOG_EXTRAS_COPY.tc, { socialKicker: "SOCIAL", socialTitle: "關注我們", socialText: "取得新測驗、產品與專案動態。" });
+Object.assign(CATALOG_EXTRAS_COPY.sc, { socialKicker: "SOCIAL", socialTitle: "关注我们", socialText: "获取新测试、产品与项目动态。" });
+Object.assign(CATALOG_EXTRAS_COPY.hx, { socialKicker: "SOCIAL", socialTitle: "關注我們", socialText: "新測驗、產品與專案動態都在這裡。" });
+Object.assign(CATALOG_EXTRAS_COPY.wy, { socialKicker: "SOCIAL", socialTitle: "關注我們", socialText: "新試、產品與專案之動態皆在此。" });
+Object.assign(CATALOG_EXTRAS_COPY.en, { socialKicker: "SOCIAL", socialTitle: "Follow us", socialText: "Find new tests, products, and project updates." });
+Object.assign(CATALOG_EXTRAS_COPY.yue, { socialKicker: "SOCIAL", socialTitle: "關注我們", socialText: "新測驗、產品同專案動態都喺呢度。" });
+Object.assign(CATALOG_EXTRAS_COPY.ja, { socialKicker: "SOCIAL", socialTitle: "フォローする", socialText: "新しい診断、プロダクト、プロジェクトの更新を確認できます。" });
 function currentCopy() {
   return SITE_COPY[currentLocale] || SITE_COPY.tc;
 }

@@ -339,12 +339,12 @@
     communityHint: "使用 QQ 掃碼加入社群，分享你的測驗結果。"
   });
   Object.assign(UI.en, {
-    communityLabel: "Turing Mirror QQ Community",
+    communityLabel: "QQ Community",
     communityNumber: "Group 1077458748",
     communityHint: "Scan with QQ to join the community and share your result."
   });
   Object.assign(UI.ja, {
-    communityLabel: "Turing Mirror QQ コミュニティ",
+    communityLabel: "QQ コミュニティ",
     communityNumber: "グループ 1077458748",
     communityHint: "QQ で QR コードを読み取り、結果をコミュニティで共有できます。"
   });

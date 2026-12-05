@@ -57,7 +57,7 @@ const COPY = {
     previewTitle: "结果图预览",
     previewHint: "长按或保存图片即可分享给朋友。",
     close: "关闭",
-    footerMoreTests: "发现更多测试", socialTitle: "关注图灵镜", socialCopy: "在图灵镜的社媒账号获取新测试、产品与项目动态。",
+    footerMoreTests: "发现更多测试", socialTitle: "关注我们", socialCopy: "在我们的社媒账号获取新测试、产品与项目动态。",
   },
   tc: {
     language: "語言", about: "關於測驗", library: "角色庫", moreTests: "更多測驗", start: "開始測驗",
@@ -68,7 +68,7 @@ const COPY = {
     quizProgress: "第 {current} 題 / 共 {total} 題", quizBack: "返回上一題", quizNote: "憑第一反應選擇即可。本輪題目從 {total} 道題庫中均衡抽取，你的選擇只保存在目前瀏覽器會話中。",
     resultTitle: "你的角色結果", retry: "再測一次", official: "查看作品官方角色頁", resultWiki: "查看角色 Wiki", score: "共鳴指數",
     posterTitle: "把這張結果帶去你的下一場演出。", posterCopy: "使用目前本地角色素材生成結果海報。海報會同時附上測驗 QR 碼與圖靈鏡 QQ 社群 QR 碼，不會上傳你的選擇。", posterDownload: "生成並下載結果圖", posterSaving: "正在生成結果圖", posterPreview: "預覽結果圖", posterPreviewing: "正在生成預覽", posterError: "結果圖生成失敗，請稍後再試。", testQr: "掃碼回到測驗",
-    communityTitle: "圖靈鏡 QQ 社群", communityHint: "點擊複製群號，或使用 QQ 掃碼加入", communityCopied: "已複製群號", communityCopy: "複製群號", previewTitle: "結果圖預覽", previewHint: "長按或保存圖片即可分享給朋友。", close: "關閉", footerMoreTests: "發現更多測驗", socialTitle: "關注圖靈鏡", socialCopy: "在圖靈鏡的社群帳號取得新測驗、產品與專案動態。",
+    communityTitle: "圖靈鏡 QQ 社群", communityHint: "點擊複製群號，或使用 QQ 掃碼加入", communityCopied: "已複製群號", communityCopy: "複製群號", previewTitle: "結果圖預覽", previewHint: "長按或保存圖片即可分享給朋友。", close: "關閉", footerMoreTests: "發現更多測驗", socialTitle: "關注我們", socialCopy: "在我們的社群帳號取得新測驗、產品與專案動態。",
   },
   en: {
     language: "Language", about: "About", library: "Character Library", moreTests: "More Tests", start: "Start Quiz",
@@ -78,8 +78,8 @@ const COPY = {
     galleryTitle: "All {characters} characters rotate on the home page.", galleryCopy: "Across {series} girl-band anime series and {bands} bands or music groups. Open any card for its Moegirl Wiki page.", bandFilter: "Filter by band", wiki: "Open character Wiki",
     quizProgress: "Question {current} / {total}", quizBack: "Previous question", quizNote: "Choose your first instinct. This round is balanced from a {total}-question pool and stays only in this browser session.",
     resultTitle: "Your character result", retry: "Try again", official: "Open official character page", resultWiki: "Open character Wiki", score: "Resonance score",
-    posterTitle: "Take this result to your next show.", posterCopy: "The poster uses the local character art and includes both the test QR code and the Turing Mirror QQ community QR code. Your choices are never uploaded.", posterDownload: "Generate and download poster", posterSaving: "Generating poster", posterPreview: "Preview poster", posterPreviewing: "Rendering preview", posterError: "Could not generate the result poster. Please try again.", testQr: "Scan to reopen this test",
-    communityTitle: "Turing Mirror QQ Community", communityHint: "Copy the group number or scan with QQ to join", communityCopied: "Group number copied", communityCopy: "Copy group number", previewTitle: "Poster preview", previewHint: "Save or long-press the image to share it.", close: "Close", footerMoreTests: "Discover more tests", socialTitle: "Follow Turing Mirror", socialCopy: "Find new tests, products, and project updates on Turing Mirror social channels.",
+    posterTitle: "Take this result to your next show.", posterCopy: "The poster uses the local character art and includes both the test QR code and the QQ community QR code. Your choices are never uploaded.", posterDownload: "Generate and download poster", posterSaving: "Generating poster", posterPreview: "Preview poster", posterPreviewing: "Rendering preview", posterError: "Could not generate the result poster. Please try again.", testQr: "Scan to reopen this test",
+    communityTitle: "QQ Community", communityHint: "Copy the group number or scan with QQ to join", communityCopied: "Group number copied", communityCopy: "Copy group number", previewTitle: "Poster preview", previewHint: "Save or long-press the image to share it.", close: "Close", footerMoreTests: "Discover more tests", socialTitle: "Follow us", socialCopy: "Find new tests, products, and project updates on our social channels.",
   },
   ja: {
     language: "言語", about: "テストについて", library: "キャラクター", moreTests: "ほかのテスト", start: "診断を始める",
@@ -89,8 +89,8 @@ const COPY = {
     galleryTitle: "{characters} 人のキャラクターをホームで順番に表示します。", galleryCopy: "{series} 作品、{bands} 組のバンド・音楽ユニットを収録。カードから萌娘百科のページを開けます。", bandFilter: "バンドで絞り込む", wiki: "キャラクター Wiki を開く",
     quizProgress: "第 {current} 問 / 全 {total} 問", quizBack: "前の質問へ", quizNote: "第一印象で選んでください。このラウンドは {total} 問のプールから選ばれ、回答はこのブラウザ内だけに保存されます。",
     resultTitle: "あなたの診断結果", retry: "もう一度", official: "公式キャラクターページ", resultWiki: "キャラクター Wiki", score: "共鳴スコア",
-    posterTitle: "次のステージにこの結果を持っていこう。", posterCopy: "ローカルのキャラクター素材で結果画像を生成します。テスト用 QR と Turing Mirror QQ コミュニティの QR を収録し、回答は送信されません。", posterDownload: "結果画像を保存", posterSaving: "結果画像を生成中", posterPreview: "結果画像を確認", posterPreviewing: "プレビューを生成中", posterError: "結果画像を生成できませんでした。", testQr: "QR で診断ページへ",
-    communityTitle: "Turing Mirror QQ コミュニティ", communityHint: "番号をコピーするか、QQ で QR を読み取って参加", communityCopied: "グループ番号をコピーしました", communityCopy: "番号をコピー", previewTitle: "結果画像プレビュー", previewHint: "画像を保存または長押しして共有できます。", close: "閉じる", footerMoreTests: "ほかのテストを見る", socialTitle: "Turing Mirror をフォロー", socialCopy: "新しい診断、プロダクト、プロジェクトの更新は公式 SNS で確認できます。",
+    posterTitle: "次のステージにこの結果を持っていこう。", posterCopy: "ローカルのキャラクター素材で結果画像を生成します。テスト用 QR と QQ コミュニティの QR を収録し、回答は送信されません。", posterDownload: "結果画像を保存", posterSaving: "結果画像を生成中", posterPreview: "結果画像を確認", posterPreviewing: "プレビューを生成中", posterError: "結果画像を生成できませんでした。", testQr: "QR で診断ページへ",
+    communityTitle: "QQ コミュニティ", communityHint: "番号をコピーするか、QQ で QR を読み取って参加", communityCopied: "グループ番号をコピーしました", communityCopy: "番号をコピー", previewTitle: "結果画像プレビュー", previewHint: "画像を保存または長押しして共有できます。", close: "閉じる", footerMoreTests: "ほかのテストを見る", socialTitle: "フォローする", socialCopy: "新しい診断、プロダクト、プロジェクトの更新は公式 SNS で確認できます。",
   },
 };
 

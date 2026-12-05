@@ -1571,7 +1571,7 @@
       if (footer.querySelector(".turing-social-links")) { return; }
       links = document.createElement("nav");
       links.className = "turing-social-links";
-      links.setAttribute("aria-label", "图灵镜社媒");
+      links.setAttribute("aria-label", "社媒账号");
       accounts.forEach(function (account) {
         var link = document.createElement("a");
         link.className = "turing-social-link";

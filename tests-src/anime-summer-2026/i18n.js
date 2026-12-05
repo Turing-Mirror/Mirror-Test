@@ -898,9 +898,9 @@
     sc: { communityLabel: "图灵镜 QQ 社群", communityNumber: "群号 1077458748", communityHint: "使用 QQ 扫码加入社群，分享你的测试结果。" },
     hx: { communityLabel: "圖靈鏡 QQ 社群", communityNumber: "群號 1077458748", communityHint: "用 QQ 掃碼進群，分享伱の測驗結果。" },
     wy: { communityLabel: "圖靈鏡 QQ 社群", communityNumber: "群號 1077458748", communityHint: "以 QQ 掃碼入群，可與諸人共話試果。" },
-    en: { communityLabel: "Turing Mirror QQ Community", communityNumber: "Group 1077458748", communityHint: "Scan with QQ to join the community and share your result." },
+    en: { communityLabel: "QQ Community", communityNumber: "Group 1077458748", communityHint: "Scan with QQ to join the community and share your result." },
     yue: { communityLabel: "圖靈鏡 QQ 社群", communityNumber: "群號 1077458748", communityHint: "用 QQ 掃碼入群，分享你嘅測驗結果。" },
-    ja: { communityLabel: "Turing Mirror QQ コミュニティ", communityNumber: "グループ 1077458748", communityHint: "QQ で QR コードを読み取り、結果をコミュニティで共有できます。" }
+    ja: { communityLabel: "QQ コミュニティ", communityNumber: "グループ 1077458748", communityHint: "QQ で QR コードを読み取り、結果をコミュニティで共有できます。" }
   };
 
   Object.keys(COMMUNITY_COPY).forEach(function (locale) {
